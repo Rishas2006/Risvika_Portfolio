@@ -1,0 +1,60 @@
+.logo {
+  flex: none;
+  overflow: visible;
+  filter: drop-shadow(0 0 12px #2fc4ff66);
+  transition:
+    transform 0.35s,
+    filter 0.35s;
+}
+.logo .draw1,
+.logo .orb {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: logo-draw 1.5s 0.25s ease forwards;
+}
+.logo .orb {
+  animation-delay: 0.7s;
+}
+.logo .node {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: logo-node 2.4s ease-in-out infinite;
+}
+@keyframes logo-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes logo-node {
+  50% {
+    transform: scale(1.6);
+    opacity: 0.5;
+  }
+}
+.brand:hover .logo {
+  transform: scale(1.08) rotate(-4deg);
+  filter: drop-shadow(0 0 20px #2fc4ffcc);
+}
+.brand-name {
+  display: grid;
+  gap: 3px;
+  line-height: 1;
+  font-size: 15px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.brand-name b {
+  color: var(--c);
+  font-weight: 700;
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo .draw1,
+  .logo .orb {
+    stroke-dashoffset: 0;
+    animation: none;
+  }
+  .logo .node {
+    animation: none;
+  }
+}

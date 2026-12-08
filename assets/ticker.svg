@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 56" width="1000" height="56" role="img" aria-label="Skills ticker"><style>
+@keyframes tw{50%{opacity:.15}}@keyframes fl{50%{transform:translateY(-4px)}}@keyframes cr{50%{opacity:0}}@keyframes gl{50%{opacity:.3}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes dash{to{stroke-dashoffset:0}}@keyframes beam{to{stroke-dashoffset:-1000}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes slide{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes sweep{from{transform:translateX(-260px)}to{transform:translateX(900px)}}
+@keyframes mq{to{transform:translateX(-50%)}}@keyframes wv{to{transform:translateX(-600px)}}
+@keyframes ping{0%{r:4;opacity:.9}100%{r:15;opacity:0}}@keyframes sp{50%{transform:scale(1.6);opacity:.5}}
+@keyframes trav{from{transform:translateY(0)}to{transform:translateY(var(--d))}}
+@keyframes run{from{transform:translateX(0)}to{transform:translateX(var(--d))}}
+@keyframes code{0%,100%{width:30px}50%{width:var(--w)}}
+.tw{animation:tw 3s ease-in-out infinite}.fl{animation:fl 5s ease-in-out infinite}.cr{animation:cr 1s steps(1) infinite}.gl{animation:gl 4s ease-in-out infinite}
+.sp{transform-box:fill-box;transform-origin:center;animation:sp 2.4s ease-in-out infinite}
+.dr{stroke-dasharray:100;stroke-dashoffset:100;animation:dash 1.6s .2s ease forwards}
+.ctr{transform-box:fill-box;transform-origin:center}
+</style><style>@keyframes tk{to{transform:translateX(-1724px)}}</style><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050b1d"/><stop offset=".6" stop-color="#0a1f45"/><stop offset="1" stop-color="#060f26"/></linearGradient>
+<linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#8cecff"/><stop offset=".5" stop-color="#2fc4ff"/><stop offset="1" stop-color="#5b86ff"/></linearGradient>
+<linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#b8c6e8"/></linearGradient>
+<linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4db3ff"/><stop offset="1" stop-color="#1f5cff"/></linearGradient>
+<linearGradient id="og" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1f5cff"/><stop offset="1" stop-color="#7fd3ff"/></linearGradient>
+<linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2fc4ff"/><stop offset="1" stop-color="#6a4dff"/></linearGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="bm" x1="0" x2="1"><stop offset="0" stop-color="#2fc4ff" stop-opacity="0"/><stop offset=".5" stop-color="#7fe0ff"/><stop offset="1" stop-color="#6a4dff" stop-opacity="0"/></linearGradient>
+<pattern id="gr" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#5aa0e6" stroke-opacity=".10"/></pattern>
+<radialGradient id="gw" cx=".8" cy="0" r="1"><stop offset="0" stop-color="#2fc4ff" stop-opacity=".24"/><stop offset="1" stop-color="#2fc4ff" stop-opacity="0"/></radialGradient>
+</defs><rect width="1000" height="56" fill="#07122b"/><rect y="0" width="1000" height="1.5" fill="url(#lg)" opacity=".6"/><rect y="54.5" width="1000" height="1.5" fill="url(#lg)" opacity=".6"/><clipPath id="tc"><rect width="1000" height="56"/></clipPath><g clip-path="url(#tc)"><g style="animation:tk 38s linear infinite"><text font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" x="0" y="34" font-size="15" letter-spacing="2" fill="#8fb4de" xml:space="preserve">FULL-STACK WEB DEVELOPMENT   ◆   JAVA   ◆   MYSQL   ◆   POSTGRESQL   ◆   REACT   ◆   NEXT.JS   ◆   VERCEL   ◆   AI-ASSISTED PRODUCT BUILDING   ◆   ALWAYS LEARNING   ◆   FULL-STACK WEB DEVELOPMENT   ◆   JAVA   ◆   MYSQL   ◆   POSTGRESQL   ◆   REACT   ◆   NEXT.JS   ◆   VERCEL   ◆   AI-ASSISTED PRODUCT BUILDING   ◆   ALWAYS LEARNING   ◆   FULL-STACK WEB DEVELOPMENT   ◆   JAVA   ◆   MYSQL   ◆   POSTGRESQL   ◆   REACT   ◆   NEXT.JS   ◆   VERCEL   ◆   AI-ASSISTED PRODUCT BUILDING   ◆   ALWAYS LEARNING   ◆   </text></g></g><rect width="90" height="56" fill="#07122b" opacity=".9"/><rect x="910" width="90" height="56" fill="#07122b" opacity=".9"/></svg>
