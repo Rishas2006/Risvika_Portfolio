@@ -38,7 +38,7 @@ export const portfolio = {
   contact: {
     whatsapp: "94769922163",
     linkedin: "https://www.linkedin.com/in/risvika-mohanaraj/",
-    github: "https://github.com/yourusername",
+    github: "https://github.com/Rishas2006",
     instagram: "https://www.instagram.com/its_rish_06",
     live: "https://your-portfolio.vercel.app",
   },
